@@ -2,7 +2,7 @@
 
 ## Projective 3-Point Algorithm
 
-Given the intrinsic parameters, compute the 6 extrinisic parameters
+Given the intrinsic parameters, compute the 6 extrinsic parameters
 
 ## Mapping Model
 
