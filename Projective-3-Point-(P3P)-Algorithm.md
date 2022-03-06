@@ -6,7 +6,7 @@ Given the intrinsic parameters, compute the 6 extrinsic parameters
 
 ## Mapping Model
 
-$$ x = KR[I_3|-E]X = PX $$
+$$ x = KR[I_3|-E]X = PX $$  
 $x$ : observed image point, in image plane.  
 $K$ : intrinsics.  
 $R[I_3|-X_0]$ : extrinsics.  
