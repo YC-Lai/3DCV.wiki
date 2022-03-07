@@ -6,7 +6,7 @@ Given the intrinsic parameters, compute the 6 extrinisic parameters
 
 ## Mapping Model
 
-<!-- $x = KR[I_3|-E]X = PX$ --> <img style="transform: translateY(0.1em); background: white; " src="https://render.githubusercontent.com/render/math?math=x%20%3D%20KR%5BI_3%7C-E%5DX%20%3D%20PX">
+<!-- $x = KR[I_3|-E]X = PX$ --> <img style="transform: translateY(0.1em); background: white; " src="https://render.githubusercontent.com/render/math?math=x%20%3D%20KR%5BI_3%7C-E%5DX%20%3D%20PX"><br>
 
 <!-- $x$ --> <img style="transform: translateY(0.1em); background: white;" src="https://render.githubusercontent.com/render/math?math=x"> : observed image point, in image plane.<br>
 
@@ -62,22 +62,19 @@ After get the solution, solve for <!-- $v$ --> <img style="transform: translateY
 
 ### Step 2: Orientation of the Camera
 
-<!-- $x = KR[I_3|-X_0]X$ --> <img style="transform: translateY(0.1em); background: white; " src="https://render.githubusercontent.com/render/math?math=x%20%3D%20KR%5BI_3%7C-X_0%5DX">
+<!-- $x = KR[I_3|-X_0]X$ --> <img style="transform: translateY(0.1em); background: white; " src="https://render.githubusercontent.com/render/math?math=x%20%3D%20KR%5BI_3%7C-X_0%5DX"><br>
 
-<!-- $s_i \vec{x_i^s} = R(X_i - E), \quad \vec{x_i^s} = -sign(c)N(K^{-1}x_i)$ --> <img style="transform: translateY(0.1em); background: white; " src="https://render.githubusercontent.com/render/math?math=s_i%20%5Cvec%7Bx_i%5Es%7D%20%3D%20R(X_i%20-%20E)%2C%20%5Cquad%20%5Cvec%7Bx_i%5Es%7D%20%3D%20-sign(c)N(K%5E%7B-1%7Dx_i)">
+<!-- $s_i \vec{x_i^s} = R(X_i - E), \quad \vec{x_i^s} = -sign(c)N(K^{-1}x_i)$ --> <img style="transform: translateY(0.1em); background: white; " src="https://render.githubusercontent.com/render/math?math=s_i%20%5Cvec%7Bx_i%5Es%7D%20%3D%20R(X_i%20-%20E)%2C%20%5Cquad%20%5Cvec%7Bx_i%5Es%7D%20%3D%20-sign(c)N(K%5E%7B-1%7Dx_i)"><br>
 
 <!-- $-sign(c)$ --> <img style="transform: translateY(0.1em); background: white;" src="https://render.githubusercontent.com/render/math?math=-sign(c)">: ensure ray directions are pointing to the object points<br>
 
-<!-- $N(x) = x/|x|$ --> <img style="transform: translateY(0.1em); background: white;" src="https://render.githubusercontent.com/render/math?math=N(x)%20%3D%20x%2F%7Cx%7C">: spherical normalization  
-  
-    
+<!-- $N(x) = x/|x|$ --> <img style="transform: translateY(0.1em); background: white;" src="https://render.githubusercontent.com/render/math?math=N(x)%20%3D%20x%2F%7Cx%7C">: spherical normalization<br>
+
 1. Compute 3D coordinates of the control points in the camera system
 <!-- $\vec{X_i^s} = s_i \vec{x_i^s}$ --> <img style="transform: translateY(0.1em); background: white; " src="https://render.githubusercontent.com/render/math?math=%5Cvec%7BX_i%5Es%7D%20%3D%20s_i%20%5Cvec%7Bx_i%5Es%7D">
 
-
 2. Compute coordinate transformation for
 <!-- $\vec{X_i^s} = R(X_i - E)$ --> <img style="transform: translateY(0.1em); background: white; " src="https://render.githubusercontent.com/render/math?math=%5Cvec%7BX_i%5Es%7D%20%3D%20R(X_i%20-%20E)">
-
 
 ## P3P in a Nutshell
 
