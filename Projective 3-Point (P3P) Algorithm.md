@@ -109,31 +109,31 @@ s_i \vec{x_i^s} = R(X_i - E), \quad \vec{x_i^s} = -sign(c)N(K^{-1}x_i)
 $$ -->
 
 <div align="center"><img style="background: white;" src="https://render.githubusercontent.com/render/math?math=s_i%20%5Cvec%7Bx_i%5Es%7D%20%3D%20R(X_i%20-%20E)%2C%20%5Cquad%20%5Cvec%7Bx_i%5Es%7D%20%3D%20-sign(c)N(K%5E%7B-1%7Dx_i)"></div>
-<!-- $-sign(c)$ --> <img style="transform: translateY(0.1em); background: white;" src="https://render.githubusercontent.com/render/math?math=-sign(c)">: ensure ray directions are pointing to the object points  
+<!-- $-sign(c)$ --> <img style="transform: translateY(0.1em); background: white;" src="https://render.githubusercontent.com/render/math?math=-sign(c)">: ensure ray directions are pointing to the object points
 
 <!-- $N(x) = x/|x|$ --> <img style="transform: translateY(0.1em); background: white;" src="https://render.githubusercontent.com/render/math?math=N(x)%20%3D%20x%2F%7Cx%7C">: spherical normalization
 
-1. Compute 3D coordinates of the control points in the camera system  
+1. Compute 3D coordinates of the control points in the camera system
 <!-- $$
 \vec{X_i^s} = s_i \vec{x_i^s}
-$$ --> 
+$$ -->
 
 <div align="center"><img style="background: white;" src="https://render.githubusercontent.com/render/math?math=%5Cvec%7BX_i%5Es%7D%20%3D%20s_i%20%5Cvec%7Bx_i%5Es%7D"></div>
 
 2. Compute coordinate transformation for
 <!-- $$
 \vec{X_i^s} = R(X_i - E)
-$$ --> 
+$$ -->
 
 <div align="center"><img style="background: white;" src="https://render.githubusercontent.com/render/math?math=%5Cvec%7BX_i%5Es%7D%20%3D%20R(X_i%20-%20E)"></div>
 
 ## P3P in a Nutshell
 
-1. Compute angles  
+1. Compute angles
    <!-- $\alpha, \beta, \gamma$ --> <img style="transform: translateY(0.1em); background: white;" src="https://render.githubusercontent.com/render/math?math=%5Calpha%2C%20%5Cbeta%2C%20%5Cgamma">
-2. Computes distances  
+2. Computes distances
    <!-- ${\lbrace s_1, s_2, s_3 \rbrace}_{1, ..., 4}$ --> <img style="transform: translateY(0.1em); background: white;" src="https://render.githubusercontent.com/render/math?math=%7B%5Clbrace%20s_1%2C%20s_2%2C%20s_3%20%5Crbrace%7D_%7B1%2C%20...%2C%204%7D">
-3. Identify correct solution through 4th point  
+3. Identify correct solution through 4th point
    <!-- $s_1, s_2, s_3$ --> <img style="transform: translateY(0.1em); background: white;" src="https://render.githubusercontent.com/render/math?math=s_1%2C%20s_2%2C%20s_3">
-4. Compute coordinate transformation  
+4. Compute coordinate transformation
    <!-- $R, X_0$ --> <img style="transform: translateY(0.1em); background: white;" src="https://render.githubusercontent.com/render/math?math=R%2C%20X_0">
