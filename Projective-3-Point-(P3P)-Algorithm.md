@@ -1,4 +1,4 @@
-![](/images/Geometry-of-the-Perspective3Point-P3P-problem.jpg)
+![image](images/Geometry-of-the-Perspective3Point-P3P-problem.jpg)
 
 ## Projective 3-Point Algorithm
 
